@@ -29,7 +29,7 @@ export default function Home() {
             </motion.span>
             <motion.h1
               {...fade(0.1)}
-              className="mt-6 font-display text-5xl font-bold leading-[1.05] tracking-tight text-white md:text-7xl"
+              className="mt-6 font-display text-4xl font-bold leading-[1.05] tracking-tight text-white md:text-6xl"
             >
               I'm {NAME.split(" ")[0]}.
               <br />
