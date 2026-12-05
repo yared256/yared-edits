@@ -15,12 +15,20 @@ export default function Home() {
   return (
     <>
       {/* HERO */}
-      <section className="relative overflow-hidden px-6 pt-32 md:pt-40">
+      <section className="relative isolate flex min-h-[720px] items-center justify-center overflow-hidden px-6 py-32 md:min-h-[800px]">
+        <img
+          src="/yared.jpg"
+          alt=""
+          aria-hidden="true"
+          fetchpriority="high"
+          className="absolute inset-0 h-full w-full object-cover object-[center_20%] opacity-35"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-navy-900/45 via-navy-900/65 to-navy-900" />
         <div className="glow-blob -left-32 top-20 h-96 w-96 bg-sky/20" />
         <div className="glow-blob -right-24 top-60 h-80 w-80 bg-navy-700/70" />
 
-        <div className="relative mx-auto grid max-w-6xl items-end gap-10 md:grid-cols-2">
-          <div className="pb-6 md:pb-24">
+        <div className="relative mx-auto w-full max-w-4xl text-center">
+          <div>
             <motion.span
               {...fade(0)}
               className="inline-block rounded-full border border-sky/30 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.2em] text-sky-soft"
@@ -33,13 +41,13 @@ export default function Home() {
             >
               I'm {NAME.split(" ")[0]}.
               <br />
-              <span className="text-sky">I cut videos that perform.</span>
+              <span className="text-sky">I cut & Design videos that perform.</span>
             </motion.h1>
-            <motion.p {...fade(0.2)} className="mt-6 max-w-md text-lg leading-relaxed text-sky-soft/90">
+            <motion.p {...fade(0.2)} className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-sky-soft/90">
               High-quality, result-oriented short-form edits built in Premiere Pro and After Effects,
               made to stop the scroll and grow your audience.
             </motion.p>
-            <motion.div {...fade(0.3)} className="mt-9 flex flex-wrap gap-3">
+            <motion.div {...fade(0.3)} className="mt-9 flex flex-wrap justify-center gap-3">
               <Link
                 to="/works"
                 className="rounded-full bg-sky px-7 py-3.5 font-semibold text-navy-900 transition hover:bg-sky-soft"
@@ -56,25 +64,6 @@ export default function Home() {
               </a>
             </motion.div>
           </div>
-
-          {/* Photo — bottom is cropped by the container */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.96 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.15 }}
-            className="relative mx-auto w-full max-w-md"
-          >
-            <div className="absolute inset-x-6 bottom-0 top-10 rounded-t-[3rem] bg-gradient-to-b from-sky/30 to-navy-800" />
-            <div className="relative h-[480px] overflow-hidden rounded-t-[3rem] border border-b-0 border-sky/30 md:h-[560px]">
-              <img
-                src="/yared.jpg"
-                alt={NAME}
-                fetchpriority="high"
-                className="h-full w-full object-cover object-top"
-              />
-              <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-navy-900 to-transparent" />
-            </div>
-          </motion.div>
         </div>
       </section>
 
