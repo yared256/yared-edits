@@ -7,7 +7,7 @@ export const PHONE_TEL = "tel:+251926556520";
 
 // YouTube Shorts IDs (replace / add more here any time)
 export const VIDEOS = [
-  { id: "ET5Dc2UW7yY", title: "Short-form edit 01" },
+  { id: "ux6f6eDctN0", title: "Short-form edit 01" },
   { id: "tmeOXX4WwbU", title: "Short-form edit 02" },
   { id: "WD0KxQJmyAA", title: "Short-form edit 03" },
   { id: "UkUtBcBENQ8", title: "Short-form edit 04" },
