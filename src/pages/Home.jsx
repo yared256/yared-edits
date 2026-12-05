@@ -64,14 +64,14 @@ export default function Home() {
             className="relative mx-auto w-full max-w-md"
           >
             <div className="absolute inset-x-6 bottom-0 top-10 rounded-t-[3rem] bg-gradient-to-b from-sky/30 to-navy-800" />
-            <div className="relative h-[360px] overflow-hidden rounded-t-[2rem] border border-b-0 border-sky/30 sm:h-[440px] sm:rounded-t-[3rem] md:h-[560px]">
+            <div className="relative aspect-[4/7] max-h-[560px] overflow-hidden rounded-t-[2rem] border border-b-0 border-sky/30 sm:rounded-t-[3rem] md:aspect-auto md:h-[560px]">
               <img
                 src="/yared.jpg"
                 alt={NAME}
                 fetchpriority="high"
                 className="h-full w-full object-cover object-top"
               />
-              <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-navy-900 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-navy-900 to-transparent sm:h-32" />
             </div>
           </motion.div>
         </div>
