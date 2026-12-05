@@ -68,7 +68,7 @@ export default function Home() {
                 src="/yared.jpg"
                 alt={NAME}
                 fetchpriority="high"
-                className="h-full w-full object-cover object-top"
+                className="h-full w-full object-cover object-top opacity-35 md:opacity-100"
               />
               <div aria-hidden="true" className="portrait-page-fade pointer-events-none absolute inset-0" />
             </div>
