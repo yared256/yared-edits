@@ -61,18 +61,16 @@ export default function Home() {
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.15 }}
-            className="relative isolate mx-auto w-full max-w-md"
+            className="relative mx-auto w-full max-w-md"
           >
-            <div className="absolute -inset-5 rounded-[2.5rem] bg-gradient-to-br from-sky/30 via-sky/5 to-navy-700/40 blur-2xl sm:rounded-[3.5rem]" />
-            <div className="absolute -inset-[2px] rounded-[2rem] bg-gradient-to-br from-sky/80 via-sky/20 to-navy-700/80 sm:rounded-[3rem]" />
-            <div className="relative aspect-[3/4] max-h-[560px] overflow-hidden rounded-[2rem] border border-sky/35 bg-navy-800 shadow-[0_28px_90px_-32px_rgba(109,179,242,0.65)] sm:rounded-[3rem] md:aspect-auto md:h-[560px]">
+            <div className="relative aspect-[3/4] max-h-[560px] overflow-hidden rounded-[2rem] bg-transparent sm:rounded-[3rem] md:aspect-auto md:h-[560px]">
               <img
                 src="/yared.jpg"
                 alt={NAME}
                 fetchpriority="high"
                 className="h-full w-full object-cover object-top"
               />
-              <div className="absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-navy-900 to-transparent sm:h-12 md:h-32" />
+              <div aria-hidden="true" className="portrait-page-fade pointer-events-none absolute inset-0" />
             </div>
           </motion.div>
         </div>
