@@ -15,20 +15,21 @@ export default function Home() {
   return (
     <>
       {/* HERO */}
-      <section className="relative isolate flex min-h-[720px] items-center justify-center overflow-hidden px-6 py-32 md:min-h-[800px]">
+      <section className="relative isolate flex min-h-[720px] items-center overflow-hidden px-6 py-32 md:min-h-[800px]">
         <img
           src="/yared.jpg"
           alt=""
           aria-hidden="true"
           fetchpriority="high"
-          className="absolute inset-0 h-full w-full object-cover object-[center_20%] opacity-35"
+          className="absolute left-1/2 top-1/2 h-[62%] w-auto max-w-none -translate-x-[55%] -translate-y-1/2 object-contain opacity-55 sm:h-[76%] md:h-[84%] md:opacity-65"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-navy-900/45 via-navy-900/65 to-navy-900" />
+        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/90 via-navy-900/55 to-navy-900/20" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-navy-900" />
         <div className="glow-blob -left-32 top-20 h-96 w-96 bg-sky/20" />
         <div className="glow-blob -right-24 top-60 h-80 w-80 bg-navy-700/70" />
 
-        <div className="relative mx-auto w-full max-w-4xl text-center">
-          <div>
+        <div className="relative z-10 mx-auto w-full max-w-6xl">
+          <div className="max-w-2xl text-left">
             <motion.span
               {...fade(0)}
               className="inline-block rounded-full border border-sky/30 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.2em] text-sky-soft"
@@ -43,11 +44,11 @@ export default function Home() {
               <br />
               <span className="text-sky">I cut & Design videos that perform.</span>
             </motion.h1>
-            <motion.p {...fade(0.2)} className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-sky-soft/90">
+            <motion.p {...fade(0.2)} className="mt-6 max-w-xl text-lg leading-relaxed text-sky-soft/90">
               High-quality, result-oriented short-form edits built in Premiere Pro and After Effects,
               made to stop the scroll and grow your audience.
             </motion.p>
-            <motion.div {...fade(0.3)} className="mt-9 flex flex-wrap justify-center gap-3">
+            <motion.div {...fade(0.3)} className="mt-9 flex flex-wrap justify-start gap-3">
               <Link
                 to="/works"
                 className="rounded-full bg-sky px-7 py-3.5 font-semibold text-navy-900 transition hover:bg-sky-soft"
