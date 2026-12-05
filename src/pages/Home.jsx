@@ -19,8 +19,8 @@ export default function Home() {
         <div className="glow-blob -left-32 top-20 h-96 w-96 bg-sky/20" />
         <div className="glow-blob -right-24 top-60 h-80 w-80 bg-navy-700/70" />
 
-        <div className="relative mx-auto grid max-w-6xl items-end gap-8 md:gap-10 md:grid-cols-[1.3fr_0.7fr]">
-          <div className="pb-6 md:pb-24">
+        <div className="relative mx-auto grid min-h-[620px] max-w-6xl items-center gap-8 md:min-h-0 md:items-end md:gap-10 md:grid-cols-[1.3fr_0.7fr]">
+          <div className="relative z-10 pb-6 md:pb-24">
             <motion.span
               {...fade(0)}
               className="inline-block rounded-full border border-sky/30 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.2em] text-sky-soft"
@@ -61,14 +61,14 @@ export default function Home() {
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.15 }}
-            className="relative mx-auto w-full max-w-md"
+            className="absolute inset-0 z-0 flex items-center justify-center md:relative md:inset-auto md:block md:w-full md:max-w-md"
           >
-            <div className="relative aspect-[3/4] max-h-[560px] overflow-hidden rounded-[2rem] bg-transparent sm:rounded-[3rem] md:aspect-auto md:h-[560px]">
+            <div className="relative aspect-[3/4] max-h-[560px] w-full max-w-md overflow-hidden rounded-[2rem] bg-transparent sm:rounded-[3rem] md:aspect-auto md:h-[560px]">
               <img
                 src="/yared.jpg"
                 alt={NAME}
                 fetchpriority="high"
-                className="h-full w-full object-cover object-top"
+                className="h-full w-full object-cover object-top opacity-35 md:opacity-100"
               />
               <div aria-hidden="true" className="portrait-page-fade pointer-events-none absolute inset-0" />
             </div>
