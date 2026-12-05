@@ -35,6 +35,17 @@ body {
   pointer-events: none;
 }
 
+@media (max-width: 767px) {
+  .portrait-page-fade {
+    background: radial-gradient(
+      ellipse at center,
+      transparent 40%,
+      rgb(5 13 34 / 35%) 64%,
+      var(--color-navy-900) 100%
+    );
+  }
+}
+
 @keyframes marquee {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
