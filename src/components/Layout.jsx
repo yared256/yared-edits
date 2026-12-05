@@ -47,7 +47,7 @@ function Navbar() {
         </a>
 
         <button
-          className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 md:hidden"
+          className="flex h-11 w-11 flex-col items-center justify-center gap-1.5 md:hidden"
           onClick={() => setOpen((o) => !o)}
           aria-label="Menu"
         >
@@ -72,7 +72,7 @@ function Navbar() {
 
 function Footer() {
   return (
-    <footer className="border-t border-sky/15 px-6 py-8 text-center text-sm text-sky/70">
+    <footer className="border-t border-sky/15 px-4 py-6 text-center text-sm text-sky/70 sm:px-6 sm:py-8">
       © {new Date().getFullYear()} {BRAND}. All rights reserved.
     </footer>
   );

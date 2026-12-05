@@ -6,13 +6,13 @@ const Card = ({ href, label, value, cta, external, icon }) => (
     href={href}
     target={external ? "_blank" : undefined}
     rel="noreferrer"
-    className="group flex items-center justify-between gap-4 rounded-3xl border border-sky/25 bg-navy-800/60 p-6 transition hover:border-sky/70 hover:bg-navy-800"
+    className="group flex items-center justify-between gap-2 rounded-2xl border border-sky/25 bg-navy-800/60 p-4 transition hover:border-sky/70 hover:bg-navy-800 sm:gap-4 sm:rounded-3xl sm:p-6"
   >
-    <div className="flex items-center gap-4">
-      <span className="flex h-12 w-12 items-center justify-center rounded-full bg-sky text-navy-900">{icon}</span>
-      <div>
+    <div className="flex min-w-0 items-center gap-3 sm:gap-4">
+      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-sky text-navy-900 sm:h-12 sm:w-12">{icon}</span>
+      <div className="min-w-0">
         <div className="text-xs uppercase tracking-[0.2em] text-sky/60">{label}</div>
-        <div className="font-display text-xl font-semibold text-white">{value}</div>
+        <div className="break-words font-display text-base font-semibold text-white sm:text-xl">{value}</div>
       </div>
     </div>
     <span className="hidden text-sm font-semibold text-sky transition group-hover:translate-x-1 sm:block">{cta} →</span>
@@ -21,7 +21,7 @@ const Card = ({ href, label, value, cta, external, icon }) => (
 
 export default function Contact() {
   return (
-    <section className="relative min-h-[80vh] overflow-hidden px-6 pb-24 pt-36">
+    <section className="relative min-h-[80vh] overflow-hidden px-4 pb-20 pt-32 sm:px-6 sm:pb-24 sm:pt-36">
       <div className="glow-blob left-1/2 top-24 h-96 w-96 -translate-x-1/2 bg-sky/15" />
       <motion.div
         initial={{ opacity: 0, y: 24 }}
@@ -32,15 +32,15 @@ export default function Contact() {
         <span className="rounded-full border border-sky/30 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.2em] text-sky-soft">
           Contact
         </span>
-        <h1 className="mt-6 font-display text-5xl font-bold tracking-tight text-white md:text-6xl">
+        <h1 className="mt-6 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">
           Let's create something
           <span className="text-sky"> great.</span>
         </h1>
-        <p className="mx-auto mt-5 max-w-lg text-lg text-sky-soft/90">
+        <p className="mx-auto mt-5 max-w-lg text-base leading-relaxed text-sky-soft/90 sm:text-lg">
           Tell me about your project. I focus on high-quality work and results you can see in your numbers.
         </p>
 
-        <div className="mt-12 flex flex-col gap-4 text-left">
+        <div className="mt-9 flex flex-col gap-3 text-left sm:mt-12 sm:gap-4">
           <Card
             href={TELEGRAM_URL}
             external
