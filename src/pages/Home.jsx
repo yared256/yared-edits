@@ -63,12 +63,13 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.15 }}
             className="absolute inset-0 z-0 flex items-center justify-center md:relative md:inset-auto md:block md:w-full md:max-w-md"
           >
+            <div aria-hidden="true" className="pointer-events-none absolute -inset-6 hidden rounded-[4rem] bg-sky/20 blur-3xl md:block" />
             <div className="relative aspect-[3/4] max-h-[560px] w-full max-w-md overflow-hidden rounded-[2rem] bg-transparent sm:rounded-[3rem] md:aspect-auto md:h-[560px]">
               <img
                 src="/yared.jpg"
                 alt={NAME}
                 fetchpriority="high"
-                className="h-full w-full object-cover object-top opacity-35 md:opacity-100"
+                className="h-full w-full object-cover object-top opacity-35 md:opacity-75"
               />
               <div aria-hidden="true" className="portrait-page-fade pointer-events-none absolute inset-0" />
             </div>

@@ -35,16 +35,14 @@ body {
   pointer-events: none;
 }
 
-@media (max-width: 767px) {
-  .portrait-page-fade {
-    background: radial-gradient(
-      ellipse at center,
-      rgb(5 13 34 / 28%) 0%,
-      rgb(5 13 34 / 48%) 42%,
-      rgb(5 13 34 / 78%) 72%,
-      var(--color-navy-900) 100%
-    );
-  }
+.portrait-page-fade {
+  background: radial-gradient(
+    ellipse at center,
+    rgb(5 13 34 / 28%) 0%,
+    rgb(5 13 34 / 48%) 42%,
+    rgb(5 13 34 / 78%) 72%,
+    var(--color-navy-900) 100%
+  );
 }
 
 @keyframes marquee {
